@@ -1,0 +1,58 @@
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pkl
+.Python
+.env
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+node_modules/
+.next/
+dist/
+build/
+.vite/
+.turbo/
+coverage/
+
+# IDEs
+.idea/
+.vscode/
+
+# OS / temp
+*.tmp
+*.swp
+*.swo
+*.bak
+*.cache
+
+# Paper / citation artifacts (keep out of repo)
+*.docx
+paragraph_citations*
+build_citation_guide_docx.py
+create_arvion_article_docx.py
+docx_paras_tail.txt
+
+# Celery runtime
+celerybeat-schedule
+
